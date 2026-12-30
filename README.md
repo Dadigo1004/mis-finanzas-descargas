@@ -22,6 +22,8 @@ App de finanzas personales para Windows. Lee tus estados de cuenta, ordena tus g
 
 Se abre un asistente: tu nombre como aparece en el banco, cada cuándo te pagan, tus estados de cuenta y el chat (opcional). Puedes omitirlo y repetirlo desde Configuración.
 
+Al terminar, la app te ofrece un **recorrido guiado** de 1 minuto. Cada sección tiene además su propio recorrido (botón **?** junto al título o en **Ayuda → Recorridos**).
+
 Después:
 
 1. En **Revisar gastos**, elige la categoría de lo que la app no reconoció.
