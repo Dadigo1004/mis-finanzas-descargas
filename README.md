@@ -11,18 +11,21 @@ App de finanzas personales para Windows. Lee tus estados de cuenta, ordena tus g
   - **BBVA**: tarjetas de crédito.
   - **Banamex / Citibanamex**: tarjetas de crédito y cuentas de débito.
   - **Digitt**: préstamos.
+  - Otros: los de la librería común, o los que tú le enseñes (ver abajo).
 
 ## Descargar e instalar
 
-1. Abre el enlace de arriba y baja `MisFinanzas-Setup-X.Y.Z.exe` (el `.sha256` no lo necesitas).
+1. Abre el enlace de arriba y baja `MisFinanzas-Setup-X.Y.Z.exe` (los demás archivos no los necesitas).
 2. Ábrelo y sigue los pasos.
 3. Si Windows muestra **«Windows protegió tu PC»** (el instalador no está firmado), presiona **Más información** → **Ejecutar de todas formas**. Hazlo solo si el enlace te lo mandó alguien de confianza.
 
 ## Primer uso
 
-Se abre un asistente: tu nombre como aparece en el banco, cada cuándo te pagan, tus estados de cuenta y el chat (opcional). Puedes omitirlo y repetirlo desde Configuración.
+Se abre un asistente: tu nombre como aparece en el banco, cómo recibes tus ingresos (sueldo fijo u honorarios), tus estados de cuenta y el chat (opcional). Puedes omitirlo y repetirlo desde Configuración.
 
 Al terminar, la app te ofrece un **recorrido guiado** de 1 minuto. Cada sección tiene además su propio recorrido (botón **?** junto al título o en **Ayuda → Recorridos**).
+
+**Si trabajas por honorarios** (sin sueldo fijo), elige esa opción en el asistente: la app calcula un ingreso base conservador, reconoce a tus clientes, aparta una parte para impuestos (aproximada; confírmala con tu contador) y te ayuda a repartir los meses buenos. La guía está en **Ayuda → Si trabajas por honorarios**.
 
 Después:
 
@@ -73,12 +76,26 @@ La app avisa cuando hay una versión nueva y la instala con un clic; tus datos s
 ## Privacidad
 
 - Tus datos se guardan solo en tu computadora; las contraseñas, en el Administrador de credenciales de Windows.
-- Solo si usas el chat se envían a Anthropic tu pregunta y los datos necesarios para contestarla (números de cuenta ocultos).
-- Una vez al día la app pregunta a GitHub si hay versión nueva, sin enviar tus datos (se puede apagar).
+- Solo si usas el chat se envían a Anthropic tu pregunta y los datos necesarios para contestarla (números de cuenta y nombres de personas en transferencias ocultos).
+- Una vez al día la app pregunta a GitHub si hay versión nueva y formatos nuevos, sin enviar tus datos (se puede apagar).
+
+## Seguridad
+
+- **PIN (opcional):** en Configuración → Privacidad y seguridad. Cifra tus datos. Guarda el **código de recuperación**: sin PIN y sin código los datos no se pueden recuperar.
+- Activa **BitLocker** o «Cifrado del dispositivo» en Windows si tu equipo lo permite.
+- Las actualizaciones van firmadas por el autor; la app no instala una que no lo esté.
 
 ## ¿Tu banco no aparece?
 
-La app guarda el texto del PDF que no reconoce en la carpeta `datos\no_reconocidos`. Manda un estado de ejemplo a quien te compartió la app para que lo agregue; si puedes, tapa antes tu nombre, dirección y números de cuenta.
+Puedes enseñarle a la app a leerlo. No hace falta mandar tu estado de cuenta a nadie.
+
+1. En **Importar estados**, sube el PDF y presiona **Enseñar este formato**.
+2. Con clave de Claude, revisa el texto que se enviará (sin nombre, números de cuenta ni dirección) y deja que lo haga. Sin clave, marca tú las partes de un renglón.
+3. Comprueba la vista previa y presiona **Guardar formato**.
+
+**Compartirlo:** en **Mis formatos → Compartir formato**, guarda el archivo y mándalo a quien te compartió la app. No lleva movimientos ni datos personales. Si lo aprueba, les llega a todos.
+
+**Pedirlo:** si no te sale, pide ayuda a quien te compartió la app. Los formatos aprobados se bajan solos (o con **Buscar formatos nuevos**).
 
 ## Problemas y soporte
 
