@@ -7,11 +7,18 @@ App de finanzas personales para Windows. Lee tus estados de cuenta, ordena tus g
 ## Requisitos
 
 - Windows 10 u 11 de 64 bits. No necesitas permisos de administrador.
-- Bancos compatibles:
-  - **BBVA**: tarjetas de crédito.
-  - **Banamex / Citibanamex**: tarjetas de crédito y cuentas de débito.
-  - **Digitt**: préstamos.
-  - Otros: los de la librería común, o los que tú le enseñes (ver abajo).
+- Un estado de cuenta en PDF de un banco de la lista de abajo, o de otro que tú le enseñes.
+
+<!-- bancos:inicio -->
+## Bancos compatibles
+
+| Banco | Producto | Cómo |
+| --- | --- | --- |
+| BBVA | tarjeta de crédito | Incluido en la app |
+| Banamex | tarjeta de crédito | Incluido en la app |
+| Banamex | débito | Incluido en la app |
+| Digitt | préstamo | Incluido en la app |
+<!-- bancos:fin -->
 
 ## Descargar e instalar
 
@@ -96,6 +103,13 @@ Puedes enseñarle a la app a leerlo. No hace falta mandar tu estado de cuenta a 
 **Compartirlo:** en **Mis formatos → Compartir formato**, guarda el archivo y mándalo a quien te compartió la app. No lleva movimientos ni datos personales. Si lo aprueba, les llega a todos.
 
 **Pedirlo:** si no te sale, pide ayuda a quien te compartió la app. Los formatos aprobados se bajan solos (o con **Buscar formatos nuevos**).
+
+## Es de un banco de la lista, pero no lo leyó
+
+1. En **Importar estados**, junto al resultado (o en **Bancos que la app ya lee**) presiona **Es de un banco compatible, pero no lo leyó**.
+2. Di de qué banco y producto es (los PDF escaneados no se leen). La app lo revisa en tu computadora y te dice qué pasó.
+3. Elige **Enseñarle este formato a la app** (te funciona de inmediato) o **Enviar reporte**.
+4. Para el reporte: revisa la vista previa, guárdalo y mándaselo a quien administra la app. No lleva nombres, importes, números de cuenta ni el texto de tu estado: solo el diagnóstico y la forma de algunos renglones.
 
 ## Problemas y soporte
 
