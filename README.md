@@ -1,6 +1,6 @@
 # Mis finanzas
 
-App de finanzas personales para Windows. Lee tus estados de cuenta, ordena tus gastos y te arma un plan para pagar tus deudas. Tus datos se quedan en tu computadora.
+App de finanzas personales para Windows. Lee tus estados de cuenta, ordena tus gastos y te arma un plan para pagar tus deudas. Tus datos se quedan en tu computadora. **Nuevo en 1.10.0:** tipo de ingreso «Sueldo fijo + negocio», con pantalla propia para tu negocio. **En 1.9.0:** diseño renovado en toda la app, con tema claro y oscuro, menú agrupado y recorridos guiados nuevos.
 
 **[Descargar la versión más reciente](https://github.com/Dadigo1004/mis-finanzas-descargas/releases/latest)**
 
@@ -28,11 +28,11 @@ App de finanzas personales para Windows. Lee tus estados de cuenta, ordena tus g
 
 ## Primer uso
 
-Se abre un asistente: tu nombre como aparece en el banco, cómo recibes tus ingresos (sueldo fijo u honorarios), tus estados de cuenta y el chat (opcional). Puedes omitirlo y repetirlo desde Configuración.
+Se abre un asistente: tu nombre como aparece en el banco, cómo recibes tus ingresos (sueldo fijo, honorarios o sueldo fijo + negocio), tus estados de cuenta y el chat (opcional). Puedes omitirlo y repetirlo desde Configuración.
 
 Al terminar, la app te ofrece un **recorrido guiado** de 1 minuto. Cada sección tiene además su propio recorrido (botón **?** junto al título o en **Ayuda → Recorridos**).
 
-**Si trabajas por honorarios** (sin sueldo fijo), elige esa opción en el asistente: la app calcula un ingreso base conservador, reconoce a tus clientes, aparta una parte para impuestos (aproximada; confírmala con tu contador) y te ayuda a repartir los meses buenos. La guía está en **Ayuda → Si trabajas por honorarios**.
+**Si trabajas por honorarios** (sin sueldo fijo), elige esa opción en el asistente: la app calcula un ingreso base conservador, reconoce a tus clientes, aparta una parte para impuestos (aproximada; confírmala con tu contador) y te ayuda a repartir los meses buenos. La guía está en **Ayuda → Si trabajas por honorarios**. **Si además de tu sueldo tienes un negocio**, elige «Sueldo fijo + negocio»: las ventas y gastos se llevan aparte y a tu plan solo entra la utilidad. La guía está en **Ayuda → Si tienes un negocio**.
 
 Después:
 
@@ -51,14 +51,14 @@ La app solo lee: no envía, borra ni marca correos. Se conecta directo con tu pr
 1. **Configuración → Correo → Outlook / Hotmail → Conectar Outlook**.
 2. Abre la página que aparece y escribe el código.
 3. Inicia sesión y acepta el permiso de solo lectura.
-4. En **Importar estados**, presiona **Sincronizar correo**.
+4. En **Importar estados**, presiona **Revisar ahora**.
 
 ### Gmail
 
 1. Activa la verificación en 2 pasos: https://myaccount.google.com/security
 2. Crea una contraseña de aplicación: https://myaccount.google.com/apppasswords
 3. **Configuración → Correo → Gmail**: pega tu correo y la contraseña de 16 letras.
-4. **Probar conexión** → **Guardar** → en Importar estados, **Sincronizar correo**.
+4. **Probar conexión** → **Guardar** → en Importar estados, **Revisar ahora**.
 
 No funciona con cuentas de trabajo o escuela.
 
@@ -78,7 +78,8 @@ Puedes hacerle preguntas sobre tus finanzas. **Se paga por uso**, aparte de cual
 
 ## Actualizaciones
 
-La app avisa cuando hay una versión nueva y la instala con un clic; tus datos se conservan. Para revisar cuando quieras, presiona el número de versión al pie del menú.
+La app avisa cuando hay una versión nueva y la instala con un clic; tus datos se conservan. Para revisar cuando quieras, presiona el número de versión al pie del menú.  
+**Volver a una versión anterior:** algunas versiones cambian el formato de tus datos, así que **no basta con instalar el instalador anterior** (Releases → Assets). Antes de cambiarlo, la app guarda una copia en la carpeta `respaldos`. Cierra la app, abre tu carpeta de datos (ruta en Configuración → Acerca de), mueve `finanzas.db` a otro lado sin borrarlo, copia de `respaldos` el archivo con la fecha en que actualizaste y renómbralo `finanzas.db`; luego instala la versión anterior y no presiones «Actualizar». Lo registrado después de actualizar no estará ahí. **Con PIN**, pide ayuda antes: las versiones anteriores a la 1.7.0 no leen datos cifrados.
 
 ## Privacidad
 
